@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="login_page.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+                <div class="header">
+                    <h1>Clarify</h1>
+                    <ul>
+                        <div id="pop-main">
+                            <li><i class="fa fa-home answer-icon"></i></li>
+                            <div class="popupitems">
+                                <p>Home</p>
+                            </div>
+                        </div> 
+                        <div id="pop-main">
+                            <li><i class="fa fa-address-card answer-icon" aria-hidden="true"></i></li>
+                            <div class="popupitems">
+                                <p>Following</p>
+                            </div>
+                        </div>
+                        <div id="pop-main">
+                            <li><i class="fa fa-pencil-square answer-icon" aria-hidden="true"></i></li>
+                            <div class="popupitems">
+                                <p>Spaces</p>
+                            </div>
+                        </div>
+                        <div id="pop-main">
+                            <li><i class="fa fa-bell answer-icon" aria-hidden="true"></i></li>
+                            <div class="popupitems">
+                                <p>Notification</p>
+                            </div>
+                        </div>   
+                        
+                        
+                        
+                        
+                    </ul>     
+                    
+                    <div class="input">
+                        <i class="fa fa-search" aria-hidden="true"></i>
+                        <input type="text" name="" id="" >
+
+                    </div>
+                    <div class="header-img-con">
+                        <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" alt="" >
+                        
+                        <div id="login-container-setting">
+                             <div id="top-containter">
+                                <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" alt="" >
+                                <p>Srinivas kannana</p>
+                             </div>
+                             <div id="message_container">
+                                    <p>Messages</p>
+                                    <p>Create Ad</p>
+                                    <p>Monetization</p>
+                                    <p>Your Content & Stats</p>
+                                    <p>Bookmarks</p>
+                                    <p>Draft</p>
+                                    <p>Try Clarify+</p>
+                            </div>
+                            <div id="last-containter">
+                                <p>Settings & Privacy</p>
+                                <p>Help & Support</p>
+                                <p>Display</p>
+                                <p>Log Out</p>
+                            </div>
+                        </div>
+
+
+                    </div>
+                
+                    
+                    <!-- <i class="fa fa-globe answer-icon" aria-hidden="true"></i> -->
+                    <div class="butt3">
+                        <div class="butt">
+                            <button>Add Question</button>
+                            <i class="fa fa-caret-down unique" aria-hidden="true" onclick="addingpost()"></i>
+
+                        </div>
+
+                        <div class="popupbutton">
+                            <i class="fa fa-pencil" aria-hidden="true"></i>
+                            <span>Create Post</span>
+
+                        </div>
+                    </div>
+                </div>
+
+            </header>
+    
+     <div id="main">
+                <div id="left-container">
+                    <div class="profile-container">
+                        <div class="profile-topcontainer">
+                            <div id="profile-top-image-container">
+                                <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" alt="" >
+                            </div>
+                            <div id="profile-top-bio-container">
+                                <h1>Srinivas Kannan</h1>
+                                <p>Add profile Credentails</p>
+                                <span>0 Followers</span>
+                                <span>0 Following</span>
+                            </div>
+                            <div id="sharebutton2">
+                                <div id="sharebutton">
+                                    <i class="fa fa-share-alt" aria-hidden="true"></i>
+                                    <span>Share Profile</span>
+                                </div>
+                                
+                                <div id="sharepoint-popup">
+                                    <div id="share-social">
+                                         <i class="fa fa-twitter" aria-hidden="true"></i>
+                                         <a href="https://x.com/home"><p>Twitter</p></a>
+                                    </div>
+                                    <div id="share-social">
+                                        <i class="fa fa-facebook" aria-hidden="true"></i>
+                                        <a href="https://www.facebook.com/"><p>Facebook</p></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- <p>Write a description about yourself</p> -->
+                            
+                        </div>
+                    </div>
+                    <div id="description">
+                        <p>Write a description about yourself</p>
+                        <div id="desciption-popupbutton">
+                            <div id="description-popupbutton-top-pop-button">
+                                <h5>Aa</h5>
+                                <i class="fa fa-image" aria-hidden="true"></i>
+                            </div>
+                            <div id="description-editable-content" contenteditable="True"></div>
+                            <div id="desctiption-bottom-layer">
+                                <button>update</button>
+                                <button id="invescible">Cancel</button>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div id="profile-list-question">
+                        <ul>
+                            <li>Profile</li>
+                            <li>0 Answers</li>
+                            <li>0 Questions</li>
+                            <li>0 Posts</li>
+                            <li>0 Followers</li>
+                            <li>Following</li>
+                            <li>Edits</li>
+                            <li>Activity</li>
+                        </ul>
+                    </div>
+                </div>
+            <div id="right-container">
+                    <div id="credentials">
+                        <div id="credentials-top">
+                            <p>Credentails & Highlights</p>
+                            <i class="fa fa-pencil" aria-hidden="true"></i>
+                        </div>
+                        <div id="credentials-medium">
+                            <div id="credentails-name">
+                                <i class="fa fa-briefcase" aria-hidden="true"></i>
+                                <span name="editcredentials_details" onclick="educationcredentail()">Add Education credentials</span>
+                            </div>
+                            <div id="credentails-name">
+                                <i class="fa fa-graduation-cap" aria-hidden="true"></i>
+                                <span name="Employmentcredentails" onclick="credentail_off()">Add Employment credentials</span>
+                            </div>
+                            <div id="credentails-name">
+                                <i class="fa fa-map-marker" aria-hidden="true"></i>
+                                <span>Add location credentials</span>
+                            </div>
+                            <div id="credentails-name">
+                                <i class="fa fa-globe" aria-hidden="true"></i>
+                                <span>know Tamil</span>
+                            </div>
+                            <div id="credentails-name">
+                                <i class="fa fa-calendar" aria-hidden="true"></i>
+                                <span>Joined November 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="about">
+                        <div id="about-top">
+                            <p>About</p>
+                            <i class="fa fa-pencil" aria-hidden="true"></i>
+                        </div>
+                        <div id="about-content">
+                            <p>Tamil</p>
+                        </div>
+
+                    </div>
+
+              </div>
+              <div id="credential-main">
+                    <span name='offcredential' onclick="credentail_off()">X</span>
+                    <div id="Editcredentails">
+                        <h1>Edit credentails</h1>
+                        <p>Credentials add credibility to your content</p>
+                    </div>
+                    <div id="editcredentials_details">
+                        <div id="topeditcredentails">
+                            <span>Add Employment credentails</span>
+                        </div>
+                        <div id="mediumeditcredentails">
+                            <label for="position">Position</label>
+                            <input type="text" name="position" id="" placeholder="Accountant">
+                            <label for="Compance">Company/Organization</label>
+                            <input type="text" name="company" id="" placeholder="Type to search">
+                            <label for="Start year">Start year</label>
+                            <input type="date" name="End year" id="">
+                            <label for="End year">End year</label>
+                            <input type="date" name="End year" id="">
+                            <div id="checkbox">
+                                <input type="checkbox" name="work" id="">
+                                <label for="work">I currently work here</label>
+
+                            </div>
+                            
+                            
+                        </div>
+
+                    </div>
+
+                    <div id="button-credei">
+                        <button id="invescible" onclick="credentail_off()">Cancel</button>
+                        <button>Save</button>
+
+                    </div>
+
+                </div>
+                 <div id="education-credentials">
+        <span onclick="educationcredentail()">X</span>
+        <p>Edit Credentails</p>
+        <h5>Credentials add credibility to your content</h5>
+        <div id="education-credentials-table">
+            <div id="education-credentials-table-main">
+                <i class="fa fa-graduation-cap" aria-hidden="true"></i>
+                <span>Add education credential</span>
+            </div>
+            <div id="education-credentials-table-bottom">
+                <label for="school">School</label>
+                <input type="text" name="school" id="" placeholder="Select a school">
+                <label for="Primary major">Primary major</label>
+                <input type="text" name="Primary major" id="" placeholder="Type to search">
+                <label for="Secondary major">Secondary major</label>
+                <input type="text" name="Secondary major" id="" placeholder="Type to search">
+                <label for="Degree">Degree</label>
+                <input type="text" name="Degree" id="" placeholder="Select a degree">
+                <label for="Graduation year">Graduation year</label>
+                <input type="number" name="graduation_year" placeholder="YYYY" min="1900" max="2099"step="1">
+            </div>
+             <div id="button-credei">
+                    <button id="invescible" onclick="educationcredentail()">Cancel</button>
+                    <button>Save</button>
+
+             </div>
+
+
+        </div>
+        
+
+    </div>      
+        </div>
+
+
+    <script src="login_page.js"></script>
+    <script src="client.js"></script>    
+                  
+    
+    
+</body>
+</html>

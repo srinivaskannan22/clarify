@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Clarify</h1>
+        <ul>
+            <li><i class="fa fa-home answer-icon"></i></li>
+            <li><i class="fa fa-address-card answer-icon" aria-hidden="true"></i></li>
+            <li><i class="fa fa-pencil-square answer-icon" aria-hidden="true"></i></li>
+            <li><i class="fa fa-users answer-icon" aria-hidden="true"></i></li>
+            <li><i class="fa fa-bell answer-icon" aria-hidden="true"></i></li>
+        </ul>     
+        
+        <div class="input">
+            <i class="fa fa-search" aria-hidden="true"></i>
+            <input type="text" name="" id="" >
+
+        </div>
+        
+        <i class="fa fa-globe answer-icon" aria-hidden="true"></i>
+         <div class="butt3">
+            <div class="butt">
+                <button>Add Question</button>
+                <i class="fa fa-caret-down unique" aria-hidden="true" onclick="addingpost()"></i>
+
+            </div>
+
+            <div class="popupbutton">
+                <i class="fa fa-pencil" aria-hidden="true"></i>
+                <span>Create Post</span>
+
+            </div>
+         </div>
+         
+
+
+
+    </div>
+    <div class="main">
+            <div class="space_section">
+                 <div class="spacebutton">
+                        <button>+</button>
+                        <span>Create Space</span>
+                    </div>
+                    <div class="space">
+                    <div>
+                            <img src="" alt="">
+                            <span>Science</span>
+                        </div>
+                        <div>
+                            <img src="" alt="">
+                            <span>Technology</span>
+                        </div>  
+                        <div>
+                            <img src="" alt="">
+                            <span>Mathematics</span>
+                        </div>
+                
+                </div> 
+                <div class="space-end">
+                    <p>
+                        About QuoraTermsPrivacyAcceptable UseAdvertiseYour Ad ChoicesGrievance OfficerCareersPressCompany
+                    </p>
+                </div>   
+            </div>
+        <div class="blog_section">
+            <!-- <div class="input_section">
+                <input type="text" placeholder="what do you want to share?">
+                <div class="button_blogsection">
+                    <div class="button">
+                        <i class="fa fa-comment" aria-hidden="true"></i>
+                        <button>Ask</button>
+                    </div>
+                    <div class="button">
+                        <i class="fa fa-pencil-square" aria-hidden="true"></i>
+                     <button>answer</button>
+                    </div>
+                    <div class="button">
+                        <i class="fa fa-pencil" aria-hidden="true"></i>
+                        <button>Post</button>
+                    </div>
+                </div>
+            </div> -->
+            <div class="blog_content">
+                <h5>Question for you</h5>
+                <div class="space2 fm">
+                    <div class="top_space">
+                        <h3><a href="">What’s the biggest mistake small businesses make with their website?</a></h3>
+                        <h6>X</h6>
+                    </div>
+                    <div id="answer_space">
+                        <span>Not yet answer</span>
+                        <span>Last Requested by Monday</span>
+                    </div>
+                    <div id="button">
+                        <div class="button_answer st">
+                            <i class="fa fa-pencil-square" aria-hidden="true"></i>
+                            <button>Answer</button>
+                        </div>
+                        <div class="button_follower st tf">                      
+                            <i class="fa fa-users" aria-hidden="true"></i>
+                            <button>Follower</button>
+                        </div>
+                        <div class="button_pass st tf">
+                            <i class="fa fa-ban" aria-hidden="true"></i>
+                            <button>Pass</button>
+                        </div>
+                        <div class="vote st tf lastone">
+                            <i class="fa fa-arrow-down" aria-hidden="true" ></i>
+                            <i class="fa fa-ellipsis-h" aria-hidden="true" ></i>
+                        </div>
+
+                    </div>
+                    
+                </div>
+                <div class="space2 fm">
+                    <div class="top_space">
+                        <h3><a href="">What’s the biggest mistake small businesses make with their website?</a></h3>
+                        <h6>X</h6>
+                    </div>
+                    <div id="answer_space">
+                        <span>Not yet answer</span>
+                        <span>Last Requested by Monday</span>
+                    </div>
+                    <div id="button">
+                        <div class="button_answer st">
+                            <i class="fa fa-pencil-square" aria-hidden="true"></i>
+                            <button>Answer</button>
+                        </div>
+                        <div class="button_follower st tf">                      
+                            <i class="fa fa-users" aria-hidden="true"></i>
+                            <button>Follower</button>
+                        </div>
+                        <div class="button_pass st tf">
+                            <i class="fa fa-ban" aria-hidden="true"></i>
+                            <button>Pass</button>
+                        </div>
+                        <div class="vote st tf lastone">
+                            <i class="fa fa-arrow-down" aria-hidden="true" ></i>
+                            <i class="fa fa-ellipsis-h" aria-hidden="true" ></i>
+                        </div>
+
+                    </div>
+                    
+                </div>
+                <div class="buttonpopup space">
+                    <div class="buttonpopup2">
+                        <h5>More</h5>
+                        <i class="fa fa-caret-down" aria-hidden="true"></i>
+                    </div>
+
+                </div>        
+            </div>
+            <div class="blog_content">
+                <div id="button2">
+                    <i class="fa fa-address-card" aria-hidden="true"></i>
+                    <div class="firstcontent">
+                            <h4>Follow more topics</h4>
+                            <p>Personalize your feed with more relevant content.</p>
+                    </div>
+                </div>
+                <div class="topics_content">
+                    <div class="topic_box">
+                        <div class="content">
+                              <span>Technology</span>
+                               <p>8.5k followers</p>
+                        </div>
+                        <div id="button4">
+                            <button>Follow</button>
+                        </div>
+                        
+                    </div>
+                    <div class="topic_box">
+                        <div class="content">
+                             <span>Science</span>
+                            <p>10.2k followers</p>
+                        </div>
+                       
+                        <div id="button4">
+                            <button>Follow</button>
+                        </div>
+                       
+                    </div>
+                    <div class="topic_box">
+                        <div class="content">
+                            <span>Health</span>
+                            <p>11.5M followers</p>
+                        </div>
+                        
+                        <div id="button4">
+                            <button>Follow</button>
+                        </div>
+                    </div>
+                    <div class="topic_box">
+                        <div class="content">
+                            <span>Education</span>
+                             <p>18.5k followers</p>
+                        </div>
+                        <div id="button4">
+                            <button>Follow</button>
+                        </div>
+                    </div>
+                    <div class="topic_box">
+                        <div class="content">
+                            <span>History</span>
+                             <p>3.2M followers</p>
+                        </div>
+                        <div id="button4">
+                            <button>Follow</button>
+                        </div>
+                    </div>
+                    <div class="topic_box">
+                        <div class="content">
+                            <span>Programming</span>
+                            <p>2.7M followers</p>
+                        </div>
+                        <div id="button4">
+                            <button>Follow</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="blog_content">
+                <h5>Question for you</h5>
+                <div class="space2 fm">
+                    <div class="top_space">
+                        <h3><a href="">What’s the biggest mistake small businesses make with their website?</a></h3>
+                        <h6>X</h6>
+                    </div>
+                    <div id="answer_space">
+                        <span>Not yet answer</span>
+                        <span>Last Requested by Monday</span>
+                    </div>
+                    <div id="button">
+                        <div class="button_answer st">
+                            <i class="fa fa-pencil-square" aria-hidden="true"></i>
+                            <button>Answer</button>
+                        </div>
+                        <div class="button_follower st tf">                      
+                            <i class="fa fa-users" aria-hidden="true"></i>
+                            <button>Follower</button>
+                        </div>
+                        <div class="button_pass st tf">
+                            <i class="fa fa-ban" aria-hidden="true"></i>
+                            <button>Pass</button>
+                        </div>
+                        <div class="vote st tf lastone">
+                            <i class="fa fa-arrow-down" aria-hidden="true" ></i>
+                            <i class="fa fa-ellipsis-h" aria-hidden="true" ></i>
+                        </div>
+
+                    </div>
+                    
+                </div>
+                <div class="space2 fm">
+                    <div class="top_space">
+                        <h3><a href="">What’s the biggest mistake small businesses make with their website?</a></h3>
+                        <h6>X</h6>
+                    </div>
+                    <div id="answer_space">
+                        <span>Not yet answer</span>
+                        <span>Last Requested by Monday</span>
+                    </div>
+                    <div id="button">
+                        <div class="button_answer st">
+                            <i class="fa fa-pencil-square" aria-hidden="true"></i>
+                            <button>Answer</button>
+                        </div>
+                        <div class="button_follower st tf">                      
+                            <i class="fa fa-users" aria-hidden="true"></i>
+                            <button>Follower</button>
+                        </div>
+                        <div class="button_pass st tf">
+                            <i class="fa fa-ban" aria-hidden="true"></i>
+                            <button>Pass</button>
+                        </div>
+                        <div class="vote st tf lastone">
+                            <i class="fa fa-arrow-down" aria-hidden="true" ></i>
+                            <i class="fa fa-ellipsis-h" aria-hidden="true" ></i>
+                        </div>
+
+                    </div>
+                    
+                </div>
+                <div class="endspace">
+                    <h3>Add 5 Topics you know about</h3>
+                    <p>You’ll get better questions if you add more specific topics.</p>
+                    <div id="button4 kts">
+                        <button>Add Topics</button>
+                    </div>
+                </div>
+    
+
+            </div>
+            
+            
+            
+        </div>
+    </div>
+
+<script src="client.js"></script>   
+</body>
+</html>

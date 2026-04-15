@@ -1,0 +1,130 @@
+body {
+    background-image: url("image/DrawKit Vector Illustration Animal & Pets (21).svg");
+    background-size: cover;        
+    background-position: right;  
+    background-repeat: no-repeat;  
+    height: 1000vh;
+    margin: 0;
+
+}
+.container{
+    width: 700px;
+    height: 500px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgb(184,43,39); 
+    
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f2f2f2;
+}
+.title{
+    text-align: center;
+    color: rgb(99,100,102);
+}
+.title >h1{
+    color: rgb(184,43,39);
+    margin-bottom: 0px;
+    padding: 0px;
+}
+
+.login_class{
+    display: flex;
+    
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    padding: 5px;
+    border-bottom: 1px solid rgb(223,224,225);
+    
+
+}
+.login_class .signup{
+    flex: 1;
+    color: #9e9fa1;
+    padding: 10px;
+    border-right: 1px solid rgb(223,224,225);
+    
+
+}
+.login_class .signupbutton{
+    display: flex;
+    border-radius: 5px;
+    padding: 10px;
+    color: rgb(97,97,97);
+    border: 1px solid rgb(239,240,240);
+    height: 30px;
+    overflow: scroll;
+    text-align: center;
+    margin-bottom: 10px;
+    gap: 10px;
+    width: 300px;
+    /* justify-content: center; */
+    align-items: center;
+
+}
+.signupbutton:hover{
+    background-color: #e4e5e6;
+
+}
+.login_class img{
+    width: 30px;
+    height: 30px;
+}
+.signup .signup3{
+    text-align: center;
+    
+}
+.signup3 a{
+    text-decoration: none;
+    color: rgb(99,100,102);
+    text-align: center;
+}
+
+.login h3{
+    color: rgb(40,40,41);
+    padding: 5px;
+    border-bottom: 1px solid rgb(239,240,240);
+}
+.login{
+    flex: 1;
+}
+.login_email label{
+    display: block;
+
+}
+.login_email input{
+    width: 95%;
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid rgb(223,224,225);
+    border-radius: 5px;
+}
+.login_end{
+    display: flex;
+    text-transform: capitalize;
+    color:#9e9fa1;
+    padding: 20px;
+
+
+}
+.login_end button{
+    margin-left: auto;
+    padding: 10px 20px;
+    border: none;
+    background-color:rgb(153,180,255);
+    color: white;
+    border-radius: 50px;
+}
+.endlogin{
+    color: rgb(139, 141, 143);
+    text-align: center;
+
+}
+

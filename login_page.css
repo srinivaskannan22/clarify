@@ -1,0 +1,451 @@
+:root{
+     --primary_color:#6d6e70;
+    --secondary_color:#b82b27;
+    --heading_color:rgb(99,100,102);
+    --border_color:rgb(223,224,225);
+    --button_color:rgb(64,117,255);
+    --popupcolor:rgb(247,247,248);
+}
+
+#profile-container{
+    display: flex;
+}
+
+#main{
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+}
+
+.profile-topcontainer{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    
+}
+
+#profile-top-image-container img{
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    margin: 0px;;
+}
+
+#profile-top-bio-container h1{
+    margin: 0px;
+    color: black;
+
+}
+
+[name="editcredentials_details"]{
+    color: var(--button_color);
+   
+    
+}
+[name="editcredentials_details"]:hover{
+    
+     text-decoration: underline;
+
+}
+
+
+
+#profile-top-bio-container {
+    color: var(--primary_color);
+}
+
+#sharebutton{
+    justify-self: flex-end;
+    align-self: flex-start;
+    cursor: pointer;
+}
+
+#sharebutton:hover{
+    text-decoration: underline;
+
+}
+
+#sharepoint-popup{
+    display: none;
+    position: absolute;
+    background-color: white;
+    border: 1px solid var(--border_color);
+    border-radius: 10px;
+    /* margin-top: 10px; */
+    /* padding: 10px; */
+    z-index: 10;
+    width: 100px;
+    margin: 0px;
+}
+
+#share-social{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    /* padding: 5px; */
+    margin: 0px;
+    padding: 0px;
+    
+}
+
+#share-social a{
+    text-decoration: none;
+    color: var(--primary_color);
+}
+#share-social:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+#description p{
+    color: var(--primary_color);
+
+}
+#description p:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+
+#desciption-popupbutton{
+    color: var(--primary_color);
+    border: 1px solid var(--border_color);
+    border-radius: 10px;
+    min-width: 300px;
+    width: 80%;
+     background-color: white;
+     display: none;
+}
+#description-popupbutton-top-pop-button{
+    display: flex;
+    padding: 10px;
+    border-bottom: 1px solid var(--border_color);
+    align-items: center;
+    font-size: larger;
+   
+
+    
+}
+
+#description-popupbutton-top-pop-button h5{
+    margin: 0px;
+    padding:0px 20px;
+    
+}
+
+#description-editable-content{
+    min-height: 300px;
+    border-bottom: 1px solid var(--border_color);
+    padding: 10px;
+
+}
+#desctiption-bottom-layer{
+    padding: 10px;
+    background-color: var(--popupcolor);
+}
+
+#desctiption-bottom-layer button{
+    background-color: var(--button_color);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: large;
+    cursor: pointer;
+}
+
+#desctiption-bottom-layer button:nth-child(2),button#invescible{
+   background-color: transparent;
+  color: var(--primary_color);
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+}
+
+
+#profile-list-question{
+    border-bottom: 1px solid var(--border_color);
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+}
+
+#profile-list-question ul{
+    list-style-type: none;
+    padding: 0px;
+    display: flex;
+    color: var(--primary_color);
+    margin-bottom: 0px;
+}
+
+#profile-list-question li{
+    padding: 10px;
+    margin-bottom: 0px;
+    cursor: pointer;
+}
+
+#profile-list-question li:hover{
+    padding: 10px;
+    background-color: var(--border_color);
+}
+
+#credentials{
+    color: var(--primary_color);
+    width: 500px;
+    margin-right: 10px;
+}
+
+#credentials-top{
+    display: flex;
+    border-bottom: 1px solid var(--border_color);
+    padding: 10px;
+    width: 100%;
+}
+
+#credentials-top p{
+    margin: 0px;
+    padding: 10px;
+    flex: 1;
+    font-size: larger;
+    color: black;
+    font-weight: bold;
+}
+
+#credentials-top i{
+    /* justify-self: flex-end;
+    align-self: flex-end; */
+    border: 1px solid var(--border_color);
+    padding: 10px;
+    border-radius: 50%;
+}
+
+#right-container{
+    margin-left: 50px;
+}
+
+
+#credentails-name{
+    padding: 10px;
+    font-size: large;
+}
+
+#credentials-medium{
+    padding: 10px;
+}
+
+#about-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid var(--border_color);
+    color: var(--primary_color);
+}
+
+#about-top i{
+    border: 1px solid var(--border_color);
+    padding: 10px;
+    border-radius: 50%;
+}
+
+#about-top p{
+    color: black;
+    font-weight: bold;
+    margin: 0px;
+    font-size: larger;
+}
+
+#about-content{
+    padding: 10px;
+}
+
+
+
+/*
+
+credetenail pop up css
+
+*/
+
+#credential-main{
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    border: 1px solid var(--border_color);
+    border-radius: 10px;
+    z-index: 20;
+    width: 600px;
+    padding: 10px;
+    margin: 0px;
+
+}
+
+[name='offcredential']{
+    cursor: pointer;
+    font-size: large;
+    color: var(--primary_color);
+}
+
+[name="Employmentcredentails"]{
+    cursor: pointer;
+    color: var(--button_color);
+    /* text-decoration: underline; */
+}
+
+[name="Employmentcredentails"]:hover{
+    text-decoration: underline;
+}
+
+#editcredentials_details{
+    border-radius: 10px;
+    border:1px solid var(--border_color);
+    padding: 10px;
+    display: block;
+} 
+
+#mediumeditcredentails{
+    padding: 10px;
+}
+
+#editcredentials_details input{
+    display: block;
+    width: 80%;
+    margin: 10px 0px;
+}
+
+#editcredentials_details input{
+    padding: 10px;
+    border: 1px solid var(--border_color);
+    border-radius: 10px;
+}
+
+
+#topeditcredentails{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border_color);
+    padding-bottom: 10px;
+}
+
+#checkbox{
+    display: flex;
+    align-items: flex-start;
+    /* background-color: red; */
+}
+
+#checkbox label{
+    /* margin: 0px; */
+    gap: 0px;
+    padding: 0px;
+    margin: 0px;
+    color: var(--primary_color);
+    margin: 0px;
+    padding-left: 10px;
+    /* background-color: green; */
+}
+
+#checkbox input[type="checkbox"] {
+    margin-right: 10px;
+    accent-color: var(--button_color);
+    width: 18px;
+    width: 18px;
+    border-radius: 4px;
+    margin: 3px;
+    padding: 0px;
+
+}
+
+#button-credei{
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 10px;
+    padding: 20px;
+    border-top: 1px solid var(--border_color);
+}
+
+#button-credei button:nth-child(2){
+    padding: 10px 20px;
+    font-size: large;
+    cursor: pointer;
+    border-radius: 20px;
+    border: none;
+    background-color: var(--button_color);
+    color: white;
+}
+
+#Editcredentails h1{
+    font-size: x-large;
+}
+
+#education-credentials{
+    margin-bottom: 50px;
+    border: 1px solid var(--border_color);
+    border-radius: 10px;
+    padding: 20px;
+    width: 500px;
+    background-color: white;
+    position: absolute;
+    margin-right: auto;
+    margin-left: auto;
+    z-index:2;
+    display: none;
+}
+
+#education-credentials>span{
+    /* font-size: x-large; */
+    font-weight: bold;
+    color: var(--primary_color);
+}
+#education-credentials>span:hover{
+    cursor: pointer;
+}
+
+#education-credentials p{
+    color: var(--primary_color);
+    
+}
+#education-credentials h5{
+    margin: 0px;
+}
+
+
+#education-credentials-table-bottom input{
+    display: block;
+    margin: 10px 0px;
+    width: 95%;
+    padding: 10px;
+    border: 1px solid var(--border_color);
+    border-radius: 10px;
+
+
+
+}
+
+#education-credentials-table{
+    width: 90%;
+    border: 1px solid var(--border_color);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+#education-credentials-table-main{
+    width: 100%;
+    border-bottom: 1px solid var(--border_color);
+    /* padding: 10px; */
+    padding:  10px 0px;
+}
+
+#education-credentials-table-bottom{
+    padding: 20px 0px;
+    gap:10px
+}
+#education-credentials-table-bottom label{
+    color: var(--primary_color);
+    font-size: medium;
+
+}

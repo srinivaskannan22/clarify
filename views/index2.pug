@@ -1,0 +1,38 @@
+doctype html
+html(lang="en")
+head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title=title
+    link(rel="stylesheet" href="./index.css")
+body
+    div.container
+        div.title
+            h1=title
+            p A place to share knowledge and better understand the world
+        div.login_class
+            div.signup
+                p By continuing you indicate that you agree to Quora’s Terms of Service and Privacy Policy.
+                div.signupbutton
+                    img(src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="")
+                    p Continue with Google
+                div.signupbutton
+                    img(src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="")
+                    p Continue with Facebook
+                div.signup3
+                    a(href="") sign up with email
+                 
+            div.login
+                form(action="/submit" method="post")
+                    h3 Login
+                    div.login_email
+                        label(for="Email") Email
+                        input(type="text" name="Email" placeholder="Your email")
+                    div.login_email
+                        label(for="password") password
+                        input(type="password" name="password" placeholder="Your password")
+                    div.login_end
+                        a forgot password?
+                        button(type="submit") Login
+        div.endlogin
+            p About.Careers.Privacy.Terms.Contact.Languages.Your Ad Choices.Press© Clarify, Inc. 2025
